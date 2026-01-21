@@ -32,7 +32,7 @@ DbSeeder.Seed(db); w Program.cs znajdującym się w folderze /server/ i ją usun
 ## Uruchomienie projektu (poprzez Dockera)
 
 ```bash
-git clone https://github.com/rendor535/Karaoke
+git clone https://github.com/rendor535/Karaoke-v2.0-
 cd Karaoke
 
 docker compose up --build
@@ -59,6 +59,6 @@ hasło - suser123
 
 User: 
 
-login - user1@test.com"
+login - user1@test.com
 
 hasło - User123!
